@@ -1,0 +1,278 @@
+{
+  "quiz": [
+    {
+      "question": "What is the capital of France?",
+      "options": ["Berlin", "Madrid", "Paris", "Rome"],
+      "correctAnswer": "Paris"
+    },
+    {
+      "question": "What is 5 + 7?",
+      "options": ["10", "11", "12", "13"],
+      "correctAnswer": "12"
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Earth", "Mars", "Jupiter", "Venus"],
+      "correctAnswer": "Mars"
+    },
+    {
+      "question": "Who wrote 'Romeo and Juliet'?",
+      "options": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Mark Twain",
+        "Jane Austen"
+      ],
+      "correctAnswer": "William Shakespeare"
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "options": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
+      "correctAnswer": "Pacific Ocean"
+    },
+    {
+      "question": "Which language runs in web browsers?",
+      "options": ["Python", "Java", "C++", "JavaScript"],
+      "correctAnswer": "JavaScript"
+    },
+    {
+      "question": "What is the square root of 81?",
+      "options": ["7", "8", "9", "10"],
+      "correctAnswer": "9"
+    },
+    {
+      "question": "Which gas do plants absorb from the atmosphere?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+      "correctAnswer": "Carbon Dioxide"
+    },
+    {
+      "question": "Who developed the theory of relativity?",
+      "options": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Nikola Tesla",
+        "Galileo Galilei"
+      ],
+      "correctAnswer": "Albert Einstein"
+    },
+    {
+      "question": "What is the hardest natural substance?",
+      "options": ["Gold", "Iron", "Diamond", "Quartz"],
+      "correctAnswer": "Diamond"
+    },
+
+    {
+      "question": "Which continent is Brazil located in?",
+      "options": ["Africa", "Europe", "South America", "Asia"],
+      "correctAnswer": "South America"
+    },
+    {
+      "question": "What is 9 × 8?",
+      "options": ["72", "81", "64", "70"],
+      "correctAnswer": "72"
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "options": ["Au", "Ag", "Gd", "Go"],
+      "correctAnswer": "Au"
+    },
+    {
+      "question": "Which organ pumps blood through the body?",
+      "options": ["Liver", "Brain", "Heart", "Lungs"],
+      "correctAnswer": "Heart"
+    },
+    {
+      "question": "Which country is home to the Great Wall?",
+      "options": ["India", "China", "Japan", "Thailand"],
+      "correctAnswer": "China"
+    },
+    {
+      "question": "What is the freezing point of water in Celsius?",
+      "options": ["0", "32", "100", "-10"],
+      "correctAnswer": "0"
+    },
+    {
+      "question": "Which planet is the largest in our solar system?",
+      "options": ["Saturn", "Earth", "Jupiter", "Mars"],
+      "correctAnswer": "Jupiter"
+    },
+    {
+      "question": "What does RAM stand for?",
+      "options": [
+        "Random Access Memory",
+        "Read Access Memory",
+        "Rapid Action Machine",
+        "Run Active Memory"
+      ],
+      "correctAnswer": "Random Access Memory"
+    },
+    {
+      "question": "How many continents are there?",
+      "options": ["5", "6", "7", "8"],
+      "correctAnswer": "7"
+    },
+    {
+      "question": "Which instrument measures temperature?",
+      "options": ["Barometer", "Thermometer", "Speedometer", "Altimeter"],
+      "correctAnswer": "Thermometer"
+    },
+
+    {
+      "question": "What is 144 ÷ 12?",
+      "options": ["10", "11", "12", "13"],
+      "correctAnswer": "12"
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "options": ["Van Gogh", "Leonardo da Vinci", "Picasso", "Michelangelo"],
+      "correctAnswer": "Leonardo da Vinci"
+    },
+    {
+      "question": "Which metal is liquid at room temperature?",
+      "options": ["Mercury", "Iron", "Aluminum", "Copper"],
+      "correctAnswer": "Mercury"
+    },
+    {
+      "question": "What is the tallest mountain in the world?",
+      "options": ["K2", "Mount Everest", "Kilimanjaro", "Makalu"],
+      "correctAnswer": "Mount Everest"
+    },
+    {
+      "question": "Which country is known as the Land of the Rising Sun?",
+      "options": ["China", "Japan", "South Korea", "Vietnam"],
+      "correctAnswer": "Japan"
+    },
+    {
+      "question": "What is H2O commonly known as?",
+      "options": ["Salt", "Water", "Oxygen", "Hydrogen"],
+      "correctAnswer": "Water"
+    },
+    {
+      "question": "How many sides does an octagon have?",
+      "options": ["6", "7", "8", "9"],
+      "correctAnswer": "8"
+    },
+    {
+      "question": "What is 13 × 7?",
+      "options": ["91", "81", "101", "87"],
+      "correctAnswer": "91"
+    },
+    {
+      "question": "Which planet has prominent rings?",
+      "options": ["Mars", "Saturn", "Venus", "Earth"],
+      "correctAnswer": "Saturn"
+    },
+    {
+      "question": "Who discovered gravity after observing a falling apple?",
+      "options": ["Einstein", "Newton", "Galileo", "Tesla"],
+      "correctAnswer": "Newton"
+    },
+
+    {
+      "question": "Which vitamin is produced when skin is exposed to sunlight?",
+      "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+      "correctAnswer": "Vitamin D"
+    },
+    {
+      "question": "What is the largest mammal?",
+      "options": ["Elephant", "Blue Whale", "Giraffe", "Rhinoceros"],
+      "correctAnswer": "Blue Whale"
+    },
+    {
+      "question": "What is 200 ÷ 5?",
+      "options": ["30", "35", "40", "45"],
+      "correctAnswer": "40"
+    },
+    {
+      "question": "Which country hosted the 2016 Summer Olympics?",
+      "options": ["China", "Brazil", "UK", "Russia"],
+      "correctAnswer": "Brazil"
+    },
+    {
+      "question": "Which gas makes up most of Earth's atmosphere?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+      "correctAnswer": "Nitrogen"
+    },
+    {
+      "question": "What is the boiling point of water in Celsius?",
+      "options": ["90", "95", "100", "110"],
+      "correctAnswer": "100"
+    },
+    {
+      "question": "Which part of the plant carries out photosynthesis?",
+      "options": ["Root", "Stem", "Leaf", "Seed"],
+      "correctAnswer": "Leaf"
+    },
+    {
+      "question": "What is the currency of the United Kingdom?",
+      "options": ["Euro", "Dollar", "Pound", "Yen"],
+      "correctAnswer": "Pound"
+    },
+    {
+      "question": "How many degrees are in a right angle?",
+      "options": ["45", "60", "90", "180"],
+      "correctAnswer": "90"
+    },
+    {
+      "question": "Which planet is closest to the Sun?",
+      "options": ["Venus", "Mercury", "Earth", "Mars"],
+      "correctAnswer": "Mercury"
+    },
+
+    {
+      "question": "What is 17 + 26?",
+      "options": ["41", "42", "43", "44"],
+      "correctAnswer": "43"
+    },
+    {
+      "question": "Which desert is the largest hot desert in the world?",
+      "options": ["Gobi", "Sahara", "Arctic", "Kalahari"],
+      "correctAnswer": "Sahara"
+    },
+    {
+      "question": "Who invented the telephone?",
+      "options": [
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Nikola Tesla",
+        "Newton"
+      ],
+      "correctAnswer": "Alexander Graham Bell"
+    },
+    {
+      "question": "What is 8 × 12?",
+      "options": ["84", "96", "88", "92"],
+      "correctAnswer": "96"
+    },
+    {
+      "question": "Which animal is known as the King of the Jungle?",
+      "options": ["Tiger", "Lion", "Leopard", "Cheetah"],
+      "correctAnswer": "Lion"
+    },
+    {
+      "question": "Which element has the chemical symbol O?",
+      "options": ["Gold", "Oxygen", "Silver", "Iron"],
+      "correctAnswer": "Oxygen"
+    },
+    {
+      "question": "What is the speed of light approximately?",
+      "options": ["300,000 km/s", "150,000 km/s", "30,000 km/s", "3,000 km/s"],
+      "correctAnswer": "300,000 km/s"
+    },
+    {
+      "question": "Which country is the largest by land area?",
+      "options": ["USA", "China", "Canada", "Russia"],
+      "correctAnswer": "Russia"
+    },
+    {
+      "question": "What is 10 squared?",
+      "options": ["20", "50", "100", "1000"],
+      "correctAnswer": "100"
+    }
+  ]
+}
