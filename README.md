@@ -14,7 +14,6 @@ It’s designed to be easy to use and extend. You can add new questions without 
 - Randomized questions and option order each time
 - Player-defined number of questions per quiz session
 - Real-time scoring and final score calculation
-- Graceful handling of invalid inputs and keyboard interruptions
 
 ## How to Use
 
